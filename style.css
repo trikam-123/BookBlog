@@ -1,0 +1,56 @@
+*{
+    font-family: cursive;
+}
+
+body{
+    font-family: cursive;
+    padding:20px;
+    background-color: papayawhip;
+}
+
+section{
+    background-color: lightblue;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+    padding: 20px;
+    border: 5px solid steelblue;
+}
+
+button{
+  background-color: lightcoral;
+  border-radius: 15px;
+  padding: 10px 10px;
+  font-size: 20x;
+  border:none;
+}
+
+a{
+  color:papayawhip;
+  text-decoration:none;
+  font-weight: 20px;
+}
+
+img{
+  border:5px solid lightsalmon;
+  border-radius: 20px;
+   display: block;     
+   margin: 20px auto; 
+}
+
+
+h1{ 
+color:salmon;
+font-size: 50px;
+text-align:center;
+}
+
+
+h2, h3, h4{
+  color: steelblue;
+  font-size:30px;
+}
+
+p{
+  color:steelblue;
+}
